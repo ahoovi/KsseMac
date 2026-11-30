@@ -4,7 +4,21 @@ KsseMac is a macOS menu-bar app that fixes text typed in the wrong keyboard layo
 
 Each version is listed in English, followed by the original Hebrew text from kssemac.com.
 
-## 1.4.8 · 6 October 2026 · build 6 (current)
+## 1.4.9 · 30 November 2026 · build 7 (current)
+
+- Multi-line messages in Teams: conversion works even when the message spans several lines.
+
+<details>
+<summary>Original (Hebrew)</summary>
+
+<div dir="rtl">
+
+- הודעות מרובות שורות ב-Teams: ההמרה עובדת גם כשההודעה נמשכת על כמה שורות.
+
+</div>
+</details>
+
+## 1.4.8 · 6 October 2026 · build 6
 
 - Fix in WhatsApp and Teams: conversion works even when the cursor is at the end of the line. In the previous version the text was only selected and not converted.
 - The same fix in the Dia and Arc browsers and in other apps built on Chromium.
